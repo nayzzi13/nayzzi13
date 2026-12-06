@@ -68,7 +68,13 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3>EquiPay</h3>
+      <b>AI-assisted personal finance for Android · team project</b><br><br>
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Ktor</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>AI</code><br><br>
+      Ask money questions by text or voice: safe-to-spend after bills and reserves, "can I afford this?", budgets, savings goals, receipt scanning and shared expenses in groups. The AI understands the request, the code does the maths, and every sensitive action needs review and biometrics.
+    </td>
+    <td width="50%" valign="top">
       <h3>verdiff</h3>
       <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
       <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
