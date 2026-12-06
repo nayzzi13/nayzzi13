@@ -1,0 +1,85 @@
+<a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/banner.png" alt="Hi, I'm Oleksandr: indie game dev at Vilwayer Studio" width="100%"></a>
+
+# Oleksandr Bohomolov
+
+### Game Developer · Unity & Multiplayer
+
+I'm a game developer from Ukraine. With my team at **Vilwayer Studio** I make **online multiplayer games** that are loud, silly and a little chaotic.
+
+I mostly work in **Unity and C#**: gameplay, networking, physics, tools and everything it takes to ship a game on **Steam**. Outside the engine I build web games and tools with **TypeScript, React and Python**.
+
+I'm into **multiplayer game design, game feel, procedural generation** and making small teams ship big games.
+
+<p>
+  <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="https://img.shields.io/badge/Steam-171a21?style=flat&logo=steam&logoColor=white" alt="Steam"></a>
+  <a href="https://discord.gg/aecRajvF23"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.tiktok.com/@vilwayer"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://www.instagram.com/vilwayer/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+</p>
+
+---
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,ts,js,react,nodejs&perline=8" alt="Unity, C#, .NET, TypeScript, JavaScript, React, Node.js">
+  <br>
+  <img src="https://skillicons.dev/icons?i=py,redis,tailwind,vite,linux,git,github,vscode&perline=8" alt="Python, Redis, Tailwind, Vite, Linux, Git, GitHub, VS Code">
+</p>
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/cheese_panic_logo.png" alt="Cheese Panic" height="72"></a>
+      <h3>Cheese Panic</h3>
+      <b>Online 4v1 heist game · out on Steam</b><br><br>
+      <code>Unity 6</code> · <code>C#</code> · <code>URP</code> · <code>Steamworks</code> · <code>Voice chat</code><br><br>
+      Four mice have 15 minutes to steal enough food while one cat hunts them down. Proximity voice chat, karts, paper planes, three maps, 15 languages.<br><br>
+      <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/">Steam page →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Dayz34/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
+      <h3>Cheese Panic Daily</h3>
+      <b>Daily stealth puzzle on Reddit</b><br><br>
+      <code>TypeScript</code> · <code>React</code> · <code>Devvit</code> · <code>Hono</code> · <code>Redis</code><br><br>
+      A new heist every midnight with the same map for everyone. Generated levels with a solver for par, server-side replay of every run, daily leaderboard and a ghost of the best route.<br><br>
+      <a href="https://github.com/Dayz34/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>One More Time</h3>
+      <b>Game jam · PSX-style puzzle</b><br><br>
+      <code>Unity 6</code> · <code>C#</code> · <code>URP</code> · <code>Procedural audio</code><br><br>
+      A first-person bunker with 90 seconds of air. You die, but the room keeps going: the fuse burns on, the door opens and you come back to finish the job.<br><br>
+      <a href="https://github.com/Jeszter/GJ">Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>verdiff</h3>
+      <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
+      <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
+      A CI gate that catches pipelines that go green while lying: it compares what changed against what was actually checked and answers ALLOW or BLOCK with the rule and the exact line.
+    </td>
+  </tr>
+</table>
+
+---
+
+## Cheese Panic in action
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/kart_chase.gif" alt="Mice escaping the cat in a toy kart" width="100%"></td>
+    <td width="50%"><img src="assets/fp_cat_catch.gif" alt="The cat catching a mouse, first person" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/catnado.gif" alt="A whirlwind of props around the cat" width="100%"></td>
+    <td width="50%"><img src="assets/paper_plane.gif" alt="A mouse flying a paper plane" width="100%"></td>
+  </tr>
+</table>
+
+<p align="center"><sub>🧀 If you see a mouse with a cheese wedge, don't tell the cat.</sub></p>
