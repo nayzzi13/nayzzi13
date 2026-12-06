@@ -1,6 +1,6 @@
-<a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/banner.png" alt="Hi, I'm Oleksandr: indie game dev at Vilwayer Studio" width="100%"></a>
+<a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/banner.png" alt="hi, i'm nayzzi: indie game dev at Vilwayer Studio" width="100%"></a>
 
-# Oleksandr Bohomolov
+# nayzzi ♡
 
 ### Game Developer · Unity & Multiplayer
 
