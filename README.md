@@ -11,6 +11,7 @@ I mostly work in **Unity and C#**: gameplay, networking, physics, tools and ever
 I'm into **multiplayer game design, game feel, procedural generation** and making small teams ship big games.
 
 <p>
+  <a href="https://www.linkedin.com/in/oleksandr-bohomolov-178875396/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="https://img.shields.io/badge/Steam-171a21?style=flat&logo=steam&logoColor=white" alt="Steam"></a>
   <a href="https://discord.gg/aecRajvF23"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.tiktok.com/@vilwayer"><img src="https://img.shields.io/badge/TikTok-000000?style=flat&logo=tiktok&logoColor=white" alt="TikTok"></a>
