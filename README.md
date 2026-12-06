@@ -42,12 +42,12 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/">Steam page →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Dayz34/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
+      <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
       <h3>Cheese Panic Daily</h3>
       <b>Daily stealth puzzle on Reddit</b><br><br>
       <code>TypeScript</code> · <code>React</code> · <code>Devvit</code> · <code>Hono</code> · <code>Redis</code><br><br>
       A new heist every midnight with the same map for everyone. Generated levels with a solver for par, server-side replay of every run, daily leaderboard and a ghost of the best route.<br><br>
-      <a href="https://github.com/Dayz34/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
+      <a href="https://github.com/nayzzi13/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
     </td>
   </tr>
   <tr>
