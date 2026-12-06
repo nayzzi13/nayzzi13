@@ -42,6 +42,16 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/">Steam page →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://store.steampowered.com/app/4613260/Total_RepeAt/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4613260/1bdbf3e862ab4e9d3599940549e01efbb9240426/header.jpg" alt="Total RepeAt" height="72"></a>
+      <h3>Total RepeAt</h3>
+      <b>Sci-fi survival shooter · out on Steam</b><br><br>
+      <code>FPS</code> · <code>Survival</code> · <code>Sci-fi</code> · <code>Online co-op</code> · <code>Steam Achievements</code><br><br>
+      Your ship is down in Sector Omega-7 and the VOID fleet is closing in. Repair the ship, survive five enemy types and a sanity system that breaks reality in the dark, and uncover what happened to 340,000 colonists. Every death sends a new commander in.<br><br>
+      <a href="https://store.steampowered.com/app/4613260/Total_RepeAt/">Steam page →</a> · <a href="https://steamcommunity.com/app/4613260">Community hub →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
       <h3>Cheese Panic Daily</h3>
       <b>Daily stealth puzzle on Reddit</b><br><br>
@@ -49,8 +59,6 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       A new heist every midnight with the same map for everyone. Generated levels with a solver for par, server-side replay of every run, daily leaderboard and a ghost of the best route.<br><br>
       <a href="https://github.com/nayzzi13/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>One More Time</h3>
       <b>Game jam · PSX-style puzzle</b><br><br>
@@ -58,7 +66,9 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       A first-person bunker with 90 seconds of air. You die, but the room keeps going: the fuse burns on, the door opens and you come back to finish the job.<br><br>
       <a href="https://github.com/Jeszter/GJ">Repository →</a>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>verdiff</h3>
       <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
       <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
