@@ -1,4 +1,4 @@
-<a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/banner.png" alt="hi, i'm nayzzi: indie game dev at Vilwayer Studio" width="100%"></a>
+<a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/banner_nayzzi.png" alt="hi, i'm nayzzi: indie game dev at Vilwayer Studio" width="100%"></a>
 
 # nayzzi ♡
 
