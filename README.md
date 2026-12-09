@@ -58,7 +58,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
     <td width="50%" valign="top">
       <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
       <h3>Cheese Panic Daily</h3>
-      <b>Daily stealth puzzle on Reddit</b><br><br>
+      <b>Reddit Hackathon · Daily stealth puzzle</b><br><br>
       <code>TypeScript</code> · <code>React</code> · <code>Devvit</code> · <code>Hono</code> · <code>Redis</code><br><br>
       A new heist every midnight with the same map for everyone. Generated levels with a solver for par, server-side replay of every run, daily leaderboard and a ghost of the best route.<br><br>
       <a href="https://github.com/nayzzi13/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
@@ -74,7 +74,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
   <tr>
     <td width="50%" valign="top">
       <h3>EquiPay</h3>
-      <b>AI-assisted personal finance for Android · team project</b><br><br>
+      <b>Hackathon Košice 2026 · AI personal finance for Android · team project</b><br><br>
       <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Ktor</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>AI</code><br><br>
       Ask money questions by text or voice: safe-to-spend after bills and reserves, "can I afford this?", budgets, savings goals, receipt scanning and shared expenses in groups. The AI understands the request, the code does the maths, and every sensitive action needs review and biometrics.
     </td>
