@@ -1,4 +1,7 @@
-<img src="assets/banner_nayzzi_dark.png" alt="NAYZZI: game developer, Unity / C# / multiplayer" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner_nayzzi_dark.png">
+  <img src="assets/banner_nayzzi_animated.svg" alt="NAYZZI: game developer, Unity / C# / multiplayer" width="100%">
+</picture>
 
 # nayzzi ♡
 
