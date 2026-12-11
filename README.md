@@ -3,7 +3,7 @@
   <img src="assets/banner_nayzzi_animated.svg" alt="NAYZZI: game developer, Unity / C# / multiplayer" width="100%">
 </picture>
 
-# nayzzi ♡
+# nayzzi
 
 ### Game Developer · Unity & Multiplayer
 
