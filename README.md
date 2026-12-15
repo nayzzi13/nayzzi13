@@ -55,6 +55,16 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://nayzzi13.github.io/tiny-world/"><img src="assets/tiny_world.png" alt="Tiny World" height="72"></a>
+      <h3>Tiny World</h3>
+      <b>Browser game · Tiny-planet city builder · plays offline</b><br><br>
+      <code>TypeScript</code> · <code>Three.js</code> · <code>WebGL 2</code> · <code>Web Audio</code> · <code>3 languages</code><br><br>
+      Build a town on a tiny planet, link its rooftops into a constellation and watch a sky whale carry that exact pattern across the night sky. Three worlds, generative day and night music, and PNG postcards that store the whole save. English, Ukrainian and Slovak.<br><br>
+      <a href="https://nayzzi13.github.io/tiny-world/">Play in the browser →</a> · <a href="https://nayzi.itch.io/tiny-world">itch.io →</a> · <a href="https://github.com/nayzzi13/tiny-world">Repository →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
       <h3>Cheese Panic Daily</h3>
