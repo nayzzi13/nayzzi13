@@ -1,17 +1,28 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner_nayzzi_dark.png">
-  <img src="assets/banner_nayzzi_animated.svg" alt="NAYZZI: game developer, Unity / C# / multiplayer" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.jpg">
+  <img src="assets/banner.webp" alt="NAYZZI in 3D steel letters. A python made of Python code grows scales as it crosses into a game world. Python developer and game developer." width="100%">
 </picture>
 
 # nayzzi
 
-### Game Developer · Unity & Multiplayer
+I'm a developer from Ukraine and I work in two fields: **Python tools and apps**, and **online multiplayer games**.
 
-I'm a game developer from Ukraine. With my team at **Vilwayer Studio** I make **online multiplayer games** that are loud, silly and a little chaotic.
-
-I mostly work in **Unity and C#**: gameplay, networking, physics, tools and everything it takes to ship a game on **Steam**. Outside the engine I build web games and tools with **TypeScript, React and Python**.
-
-I'm into **multiplayer game design, game feel, procedural generation** and making small teams ship big games.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Python developer</h3>
+      I write tools and automation in <b>Python</b>, like a CI gate that catches pipelines that go green while lying. I also build web apps with <b>TypeScript, React and Node.js</b>.<br><br>
+      <img src="https://skillicons.dev/icons?i=py,linux,git,github,vscode,redis,ts,react,nodejs,tailwind,vite&perline=6" alt="Python, Linux, Git, GitHub, VS Code, Redis, TypeScript, React, Node.js, Tailwind, Vite"><br><br>
+      <a href="#python-and-apps">Python projects →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Game developer</h3>
+      With my team at <b>Vilwayer Studio</b> I make multiplayer games that are loud, silly and a little chaotic. I work in <b>Unity and C#</b>: gameplay, networking, physics, tools and everything it takes to ship a game on <b>Steam</b>. I'm into multiplayer game design, game feel, procedural generation and making small teams ship big games.<br><br>
+      <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,ts,js,threejs&perline=6" alt="Unity, C#, .NET, TypeScript, JavaScript, Three.js"><br><br>
+      <a href="#games">Games →</a>
+    </td>
+  </tr>
+</table>
 
 <p>
   <a href="https://www.linkedin.com/in/oleksandr-bohomolov-178875396/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -23,22 +34,35 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
 
 ---
 
-## Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,cs,dotnet,ts,js,react,nodejs&perline=8" alt="Unity, C#, .NET, TypeScript, JavaScript, React, Node.js">
-  <br>
-  <img src="https://skillicons.dev/icons?i=py,redis,tailwind,vite,linux,git,github,vscode&perline=8" alt="Python, Redis, Tailwind, Vite, Linux, Git, GitHub, VS Code">
-</p>
-
----
-
-## Featured Projects
+## Python and apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/cheese_panic_logo.png" alt="Cheese Panic" height="72"></a>
+      <img src="assets/covers/verdiff.jpg" alt="verdiff: a row of green checks with one orange cross among them" width="100%">
+      <h3>verdiff</h3>
+      <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
+      <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
+      A CI gate that catches pipelines that go green while lying: it compares what changed against what was actually checked and answers ALLOW or BLOCK with the rule and the exact line.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/covers/equipay.jpg" alt="EquiPay: a budget ring, coins and the question can I afford this?" width="100%">
+      <h3>EquiPay</h3>
+      <b>Hackathon Košice 2026 · AI personal finance for Android · team project</b><br><br>
+      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Ktor</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>AI</code><br><br>
+      Ask money questions by text or voice: safe-to-spend after bills and reserves, "can I afford this?", budgets, savings goals, receipt scanning and shared expenses in groups. The AI understands the request, the code does the maths, and every sensitive action needs review and biometrics.
+    </td>
+  </tr>
+</table>
+
+---
+
+## Games
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/"><img src="assets/covers/cheese_panic.jpg" alt="Cheese Panic: the cat hunting mice in the game" width="100%"></a>
       <h3>Cheese Panic</h3>
       <b>Online 4v1 heist game · out on Steam</b><br><br>
       <code>Unity 6</code> · <code>C#</code> · <code>URP</code> · <code>Steamworks</code> · <code>Voice chat</code><br><br>
@@ -46,7 +70,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       <a href="https://store.steampowered.com/app/5537980/Cheese_Panic/">Steam page →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://store.steampowered.com/app/4613260/Total_RepeAt/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4613260/1bdbf3e862ab4e9d3599940549e01efbb9240426/header.jpg" alt="Total RepeAt" height="72"></a>
+      <a href="https://store.steampowered.com/app/4613260/Total_RepeAt/"><img src="assets/covers/total_repeat.jpg" alt="Total RepeAt: ship wreckage in space" width="100%"></a>
       <h3>Total RepeAt</h3>
       <b>Sci-fi survival shooter · out on Steam</b><br><br>
       <code>FPS</code> · <code>Survival</code> · <code>Sci-fi</code> · <code>Online co-op</code> · <code>Steam Achievements</code><br><br>
@@ -56,7 +80,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nayzzi13.github.io/tiny-world/"><img src="assets/tiny_world.png" alt="Tiny World" height="72"></a>
+      <a href="https://nayzzi13.github.io/tiny-world/"><img src="assets/covers/tiny_world.jpg" alt="Tiny World: a small planet at night with a sky whale" width="100%"></a>
       <h3>Tiny World</h3>
       <b>Browser game · Tiny-planet city builder · plays offline</b><br><br>
       <code>TypeScript</code> · <code>Three.js</code> · <code>WebGL 2</code> · <code>Web Audio</code> · <code>3 languages</code><br><br>
@@ -64,7 +88,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       <a href="https://nayzzi13.github.io/tiny-world/">Play in the browser →</a> · <a href="https://nayzi.itch.io/tiny-world">itch.io →</a> · <a href="https://github.com/nayzzi13/tiny-world">Repository →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nayzi.itch.io/living-doodles"><img src="assets/living_doodles.png" alt="Living Doodles" height="72"></a>
+      <a href="https://nayzi.itch.io/living-doodles"><img src="assets/covers/living_doodles.jpg" alt="Living Doodles: drawn creatures racing across a notebook" width="100%"></a>
       <h3>Living Doodles</h3>
       <b>Browser game · Drawings that come alive</b><br><br>
       <code>JavaScript</code> · <code>WebGL 2</code> · <code>Web Audio</code> · <code>No engine</code> · <code>3 languages</code><br><br>
@@ -75,7 +99,7 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/cheese_panic_daily.png" alt="Cheese Panic Daily" height="72"></a>
+      <a href="https://github.com/nayzzi13/cheese-panic-daily"><img src="assets/covers/cheese_panic_daily.jpg" alt="Cheese Panic Daily: a scared mouse in the cheese and the cat right behind it" width="100%"></a>
       <h3>Cheese Panic Daily</h3>
       <b>Reddit Hackathon · Daily stealth puzzle</b><br><br>
       <code>TypeScript</code> · <code>React</code> · <code>Devvit</code> · <code>Hono</code> · <code>Redis</code><br><br>
@@ -83,25 +107,12 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
       <a href="https://github.com/nayzzi13/cheese-panic-daily">Repository →</a> · <a href="https://www.reddit.com/r/CheesePanicDaily/">Play on Reddit →</a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Jeszter/GJ"><img src="assets/covers/one_more_time.jpg" alt="One More Time: the title screen on an old TV" width="100%"></a>
       <h3>One More Time</h3>
       <b>Game jam · PSX-style puzzle</b><br><br>
       <code>Unity 6</code> · <code>C#</code> · <code>URP</code> · <code>Procedural audio</code><br><br>
       A first-person bunker with 90 seconds of air. You die, but the room keeps going: the fuse burns on, the door opens and you come back to finish the job.<br><br>
       <a href="https://github.com/Jeszter/GJ">Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>EquiPay</h3>
-      <b>Hackathon Košice 2026 · AI personal finance for Android · team project</b><br><br>
-      <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Ktor</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>AI</code><br><br>
-      Ask money questions by text or voice: safe-to-spend after bills and reserves, "can I afford this?", budgets, savings goals, receipt scanning and shared expenses in groups. The AI understands the request, the code does the maths, and every sensitive action needs review and biometrics.
-    </td>
-    <td width="50%" valign="top">
-      <h3>verdiff</h3>
-      <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
-      <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
-      A CI gate that catches pipelines that go green while lying: it compares what changed against what was actually checked and answers ALLOW or BLOCK with the rule and the exact line.
     </td>
   </tr>
 </table>
