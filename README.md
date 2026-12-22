@@ -55,13 +55,22 @@ I'm into **multiplayer game design, game feel, procedural generation** and makin
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://nayzzi13.github.io/tiny-world/"><img src="assets/tiny_world.png" alt="Tiny World" height="72"></a>
       <h3>Tiny World</h3>
       <b>Browser game · Tiny-planet city builder · plays offline</b><br><br>
       <code>TypeScript</code> · <code>Three.js</code> · <code>WebGL 2</code> · <code>Web Audio</code> · <code>3 languages</code><br><br>
       Build a town on a tiny planet, link its rooftops into a constellation and watch a sky whale carry that exact pattern across the night sky. Three worlds, generative day and night music, and PNG postcards that store the whole save. English, Ukrainian and Slovak.<br><br>
       <a href="https://nayzzi13.github.io/tiny-world/">Play in the browser →</a> · <a href="https://nayzi.itch.io/tiny-world">itch.io →</a> · <a href="https://github.com/nayzzi13/tiny-world">Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nayzi.itch.io/living-doodles"><img src="assets/living_doodles.png" alt="Living Doodles" height="72"></a>
+      <h3>Living Doodles</h3>
+      <b>Browser game · Drawings that come alive</b><br><br>
+      <code>JavaScript</code> · <code>WebGL 2</code> · <code>Web Audio</code> · <code>No engine</code> · <code>3 languages</code><br><br>
+      Draw anything in a school notebook: it puffs up into 3D, opens its eyes and walks off, and its shape decides how it moves. English, Ukrainian and Russian.<br><br>
+      Made by <b>Claude Opus 5.6</b> at max effort: idea, code, look and sound. First playable in about 45 minutes, everything in a little over an hour and a half.<br><br>
+      <a href="https://nayzi.itch.io/living-doodles">Play on itch.io →</a> · <a href="https://github.com/nayzzi13/living-doodles">Repository →</a>
     </td>
   </tr>
   <tr>
