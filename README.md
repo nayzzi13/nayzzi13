@@ -11,8 +11,8 @@ I'm a developer from Ukraine and I work in two fields: **Python tools and apps**
   <tr>
     <td width="50%" valign="top">
       <h3>Python developer</h3>
-      I write tools and automation in <b>Python</b>, like a CI gate that catches pipelines that go green while lying. I also build web apps with <b>TypeScript, React and Node.js</b>.<br><br>
-      <img src="https://skillicons.dev/icons?i=py,linux,git,github,vscode,redis,ts,react,nodejs,tailwind,vite&perline=6" alt="Python, Linux, Git, GitHub, VS Code, Redis, TypeScript, React, Node.js, Tailwind, Vite"><br><br>
+      I build tools and apps in <b>Python</b>: a private AI assistant that runs on your own computer, and a CI gate that catches pipelines that go green while lying. I also build web apps with <b>TypeScript, React and Node.js</b>.<br><br>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,linux,git,github,vscode,redis,ts,react,nodejs,tailwind,vite&perline=6" alt="Python, FastAPI, Linux, Git, GitHub, VS Code, Redis, TypeScript, React, Node.js, Tailwind, Vite"><br><br>
       <a href="#python-and-apps">Python projects →</a>
     </td>
     <td width="50%" valign="top">
@@ -39,14 +39,25 @@ I'm a developer from Ukraine and I work in two fields: **Python tools and apps**
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/covers/locus.jpg" alt="Locus: a map of contour hills named after topics, with the Locus mark over one of them" width="100%">
+      <h3>Locus</h3>
+      <b>Private AI assistant · runs on your own computer</b><br><br>
+      <code>Python</code> · <code>FastAPI</code> · <code>SQLite</code> · <code>Ollama</code> · <code>WebGL 2</code><br><br>
+      Chat with local models, ask your own documents and get answers with the file and page, see your library as a map where every topic is a hill, and let an agent do small jobs with your files. It works offline, and nothing you type or add leaves the computer.
+    </td>
+    <td width="50%" valign="top">
       <img src="assets/covers/verdiff.jpg" alt="verdiff: a row of green checks with one orange cross among them" width="100%">
       <h3>verdiff</h3>
       <b>Hackathon 2026 · "Green CI Lies"</b><br><br>
       <code>Python</code> · <code>CI/CD</code> · <code>Git</code><br><br>
       A CI gate that catches pipelines that go green while lying: it compares what changed against what was actually checked and answers ALLOW or BLOCK with the rule and the exact line.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/covers/equipay.jpg" alt="EquiPay: a budget ring, coins and the question can I afford this?" width="100%">
+    </td>
+    <td width="50%" valign="top">
       <h3>EquiPay</h3>
       <b>Hackathon Košice 2026 · AI personal finance for Android · team project</b><br><br>
       <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Ktor</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>AI</code><br><br>
